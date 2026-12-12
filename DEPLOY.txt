@@ -1,0 +1,31 @@
+Waleed Awad personal page - deployable static build
+===================================================
+
+Entry point: index.html  (put it at https://www.wonlinemarketing.com/waleed/index.html)
+
+Contents
+--------
+index.html                  the page shell (lang="ar" dir="rtl" by default)
+main.css                    all styles
+main.js                     the page itself (React bundle, includes the AR/EN copy)
+portrait-bw-*.png           the black-and-white portrait used in the hero and the bio
+logo-*.png                  the W Online logo used in the footer
+noto-sans-arabic-*.woff2    the Arabic/Latin webfont (Noto Sans Arabic, SIL Open Font License 1.1)
+
+Paths
+-----
+Every asset is referenced with a relative path (./main.js, ./main.css, ./portrait-bw-....png,
+./noto-sans-arabic-....woff2), so the page works unchanged at /waleed/ or at the site root.
+There are no absolute or external asset URLs. The only external links are the WhatsApp link
+(https://wa.me/201227716444) and the site link (https://www.wonlinemarketing.com/).
+
+Languages
+---------
+One page, one bundle. Arabic is the default. The AR / EN buttons in the header switch every
+string on the page and set <html lang> and <html dir> accordingly. Opening index.html?lang=en
+loads the English version directly, so an English link can be shared.
+
+Notes
+-----
+- The page needs no server, no build step and no API. Upload the files as they are.
+- To change any wording, edit the copy object in the source (src/App.tsx) and rebuild.
